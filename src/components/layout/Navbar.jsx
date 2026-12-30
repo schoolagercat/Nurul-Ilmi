@@ -81,7 +81,7 @@ export default function Navbar() {
           <img
             src={siteInfo.logo || schoolLogo}
             alt={`Logo ${siteInfo.nama}`}
-            className="h-9 w-9 shrink-0 object-contain bg-white border border-primary/15 p-0.5"
+            className="h-9 w-9 shrink-0 object-contain"
           />
           <span className="max-w-[230px] truncate font-extrabold sm:max-w-none">
             {siteInfo.nama}
