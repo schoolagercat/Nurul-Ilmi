@@ -1,0 +1,333 @@
+{
+  "school_profile": {
+    "nama": "SD Muhammadiyah Nurul Ilmi",
+    "namaSingkat": "SD Muh Nurul Ilmi",
+    "kecamatan": "Karangdowo, Klaten",
+    "logo": null,
+    "fotoGedung": null,
+    "taglineHero": "Tumbuh Islami, Raih Prestasi",
+    "deskripsiHero": "Sekolah dasar Islami di Karangdowo, Klaten, tempat anak belajar, berkarya, dan berakhlak baik.",
+    "npsn": "69859370",
+    "status": "Swasta",
+    "akreditasi": "B",
+    "tahunBerdiri": 2014,
+    "alamat": "Kali Tengan 001/001, Karangdowo, Karangdowo, Klaten",
+    "email": "sdmuhammadiyahnuril@gmail.com",
+    "whatsapp": "6281542450268",
+    "telepon": "",
+    "jamOperasional": "",
+    "koordinatPeta": "",
+    "urlPetaEmbed": "https://www.google.com/maps?q=Kali+Tengan+001/001,+Karangdowo,+Klaten&output=embed",
+    "sosialMedia": {
+      "instagram": "sdmuhnuril",
+      "tiktok": "sdmuhnuril",
+      "youtube": "sdmuhnuril",
+      "facebook": "Muh Nurul Ilmi"
+    },
+    "profil": {
+      "sambutanKepalaSekolah": {
+        "nama": "",
+        "jabatan": "Kepala Sekolah",
+        "foto": null,
+        "pesan": ""
+      },
+      "sejarah": "",
+      "visi": "",
+      "misi": [],
+      "tujuan": [],
+      "nilaiSekolah": [
+        {
+          "judul": "Islami",
+          "keterangan": ""
+        },
+        {
+          "judul": "Mandiri",
+          "keterangan": ""
+        },
+        {
+          "judul": "Berprestasi",
+          "keterangan": ""
+        }
+      ]
+    }
+  },
+  "teachers": [
+    {
+      "id": "guru-juli",
+      "nama": "Juli",
+      "jabatan": "Kepala Sekolah",
+      "kelompok": "Pimpinan",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-ariz",
+      "nama": "Ariz",
+      "jabatan": "Guru Agama",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-mahmud",
+      "nama": "Mahmud",
+      "jabatan": "Guru Agama",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-alfian",
+      "nama": "Alfian",
+      "jabatan": "Guru Agama",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-arief-hidayat",
+      "nama": "Arief Hidayat",
+      "jabatan": "Guru Agama",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-dwi-astuti",
+      "nama": "Dwi Astuti",
+      "jabatan": "Guru Agama",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-anisah-harini",
+      "nama": "Anisah Harini",
+      "jabatan": "Guru Agama",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-rijal-nur-hidayah",
+      "nama": "Rijal Nur Hidayah",
+      "jabatan": "Wali Kelas",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-azizah",
+      "nama": "Azizah",
+      "jabatan": "Wali Kelas",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-nuning",
+      "nama": "Nuning",
+      "jabatan": "Wali Kelas",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-anis",
+      "nama": "Anis",
+      "jabatan": "Wali Kelas",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-sofi",
+      "nama": "Sofi",
+      "jabatan": "Wali Kelas",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-padmi",
+      "nama": "Padmi",
+      "jabatan": "Wali Kelas",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-mega",
+      "nama": "Mega",
+      "jabatan": "Wali Kelas",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-nur",
+      "nama": "Nur",
+      "jabatan": "Wali Kelas",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-ranti",
+      "nama": "Ranti",
+      "jabatan": "Wali Kelas",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-jeki",
+      "nama": "Jeki",
+      "jabatan": "Wali Kelas",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-suci",
+      "nama": "Suci",
+      "jabatan": "Wali Kelas",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-ayu",
+      "nama": "Ayu",
+      "jabatan": "Wali Kelas",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-ari",
+      "nama": "Ari",
+      "jabatan": "Guru Bahasa Inggris",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-akbar",
+      "nama": "Akbar",
+      "jabatan": "Guru Olahraga",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    },
+    {
+      "id": "guru-toni",
+      "nama": "Toni",
+      "jabatan": "Guru Olahraga",
+      "kelompok": "Guru",
+      "bidang": "",
+      "foto": null
+    }
+  ],
+  "facilities": [],
+  "programs": [
+    {
+      "id": "program-calistung",
+      "nama": "Calistung",
+      "unggulan": true,
+      "kategori": "Program Unggulan",
+      "deskripsi": "",
+      "sasaran": ""
+    }
+  ],
+  "extracurriculars": [
+    {
+      "id": "calistung",
+      "nama": "Calistung",
+      "unggulan": true,
+      "kategori": "Akademik Dasar",
+      "deskripsi": "Program unggulan SD Muhammadiyah Nurul Ilmi untuk mendampingi siswa menguasai kemampuan membaca, menulis, dan berhitung.",
+      "jadwal": "",
+      "pembina": "",
+      "tempat": ""
+    },
+    {
+      "id": "tahfidz",
+      "nama": "Tahfidz",
+      "unggulan": false,
+      "kategori": "Keagamaan",
+      "deskripsi": "",
+      "jadwal": "",
+      "pembina": "",
+      "tempat": ""
+    },
+    {
+      "id": "kaligrafi",
+      "nama": "Kaligrafi",
+      "unggulan": false,
+      "kategori": "Seni & Islami",
+      "deskripsi": "",
+      "jadwal": "",
+      "pembina": "",
+      "tempat": ""
+    },
+    {
+      "id": "menari",
+      "nama": "Menari",
+      "unggulan": false,
+      "kategori": "Seni & Budaya",
+      "deskripsi": "",
+      "jadwal": "",
+      "pembina": "",
+      "tempat": ""
+    },
+    {
+      "id": "bahasa-inggris",
+      "nama": "Bahasa Inggris",
+      "unggulan": false,
+      "kategori": "Bahasa",
+      "deskripsi": "",
+      "jadwal": "",
+      "pembina": "",
+      "tempat": ""
+    },
+    {
+      "id": "tapak-suci",
+      "nama": "Tapak Suci",
+      "unggulan": false,
+      "kategori": "Ortom & Bela Diri",
+      "deskripsi": "",
+      "jadwal": "",
+      "pembina": "",
+      "tempat": ""
+    },
+    {
+      "id": "hizbul-wathan",
+      "nama": "Hizbul Wathan",
+      "unggulan": false,
+      "kategori": "Ortom & Kepanduan",
+      "deskripsi": "",
+      "jadwal": "",
+      "pembina": "",
+      "tempat": ""
+    }
+  ],
+  "achievements": [],
+  "news": [],
+  "gallery": [],
+  "downloads": [],
+  "ppdb_info": {
+    "tahunAjaran": "",
+    "statusPendaftaran": "",
+    "kuota": "",
+    "biayaPendaftaran": "",
+    "jadwalPenting": [],
+    "persyaratan": [],
+    "alurPendaftaran": [],
+    "kontakPanitia": {
+      "nama": "",
+      "whatsapp": "6281542450268",
+      "email": "sdmuhammadiyahnuril@gmail.com"
+    }
+  }
+}
